@@ -12,7 +12,7 @@
     <div class="header-inner">
         <!-- Logo Lockup: Icon on the left, stacked text on the right -->
         <a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="brand-lockup">
-            <img src="<?php echo get_template_directory_uri(); ?>/images/TR-logo2.png" alt="Total Reliance Logo" class="brand-icon">
+            <img src="<?php echo get_template_directory_uri(); ?>/images/TR-logo-3.webp" alt="Total Reliance Logo" class="brand-icon">
             <div class="brand-text">
                 <span class="text-total">TOTAL</span>
                 <span class="text-reliance">RELIANCE</span>

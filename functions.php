@@ -15,6 +15,13 @@ function totalreliance_enqueue_styles() {
             get_template_directory_uri() . '/index.css',
             array( 'tr-revamp-style' )
         );
+        
+        // Enqueue row.css for brand carousel styles
+        wp_enqueue_style(
+            'tr-row-style',
+            get_template_directory_uri() . '/row.css',
+            array( 'tr-revamp-style' )
+        );
     }
 
     if ( is_page( array('about', 'about-us') ) ) {

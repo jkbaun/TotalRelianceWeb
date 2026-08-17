@@ -48,12 +48,20 @@
   letter-spacing: -0.02em;
 }
 
+.hero-header em {
+  color: #f68b1e;
+  font-weight: 700;
+  position: relative;
+  text-shadow: 0 0 20px rgba(246, 139, 30, 0.3);
+}
+
 .hero-header span {
   display: block;
   color: #f68b1e;
   font-size: 0.75em;
   font-weight: 700;
-  margin-top: 0.4rem;
+  margin-top: 0.5rem;
+  text-shadow: 0 0 15px rgba(246, 139, 30, 0.2);
 }
 
 .hero-desc {
@@ -188,6 +196,23 @@
   color: #cbd5e1;
   line-height: 1.7;
   margin-bottom: 1.2rem;
+}
+
+/* Enhanced Why Choose Section */
+.why-chooses {
+  list-style: none;
+  margin-left: 0;
+  padding-left: 0;
+  margin-bottom: 1.5rem;
+}
+.why-chooses li {
+  color: #cbd5e1;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 0.8rem;
+}
+.why-chooses strong {
+  color: #f68b1e;
 }
 
 .about-text h3 {

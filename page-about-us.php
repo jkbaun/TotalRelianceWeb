@@ -101,10 +101,12 @@
             </div>
             <div class="about-left">
                 <div class="about-text">
-                    <h3>Why Choose Total Reliance?</h3>
-                    <p>As a leading B2B wholesale distributor in the Gulf region, we've been serving retailers since 2015. Our partnership with over 50 premium Asian skincare brands has allowed us to build the most trusted distribution channel in the Middle East.</p>
-                    <p>When you partner with Total Reliance, you're not just getting products — you're getting a dedicated wholesale partner who understands your business needs. From initial consultation to ongoing supply management, we're with you every step of the way.</p>
-                    <p>Our Bahrain headquarters operates as a full-service distribution center, handling everything from inventory management to last-mile delivery. We've handled over 100 retail partners across the GCC, and our track record speaks for itself.</p>
+                <h3>Why Choose Total Reliance?</h3>
+                <ul class="why-chooses">
+                    <li><strong>Authentic Products:</strong> Direct ties to luxury Asian brands ensure genuine products and preferred wholesale pricing.</li>
+                    <li><strong>Reliable Supply Chain:</strong> Streamlined logistics guarantee minimal lead times and consistent stock availability.</li>
+                    <li><strong>Regional Expertise:</strong> Bahrain-based operations understand GCC market dynamics and consumer preferences.</li>
+                </ul>
                 </div>
             </div>
         </div>

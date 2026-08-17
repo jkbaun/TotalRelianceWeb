@@ -19,7 +19,7 @@
         </div>
     </section>
 
-    <!-- ========== EXCLUSIVE PARTNERS ========== -->
+    <!-- ========== EXCLUSIVE PARTNERS (Visual/Informational) ========== -->
     <section class="landing-brands">
         <div class="brands-container">
             <div class="brands-header">
@@ -38,7 +38,6 @@
                         <div class="brand-info">
                             <h4>Premium Philippine Skincare</h4>
                             <p>High-quality, cruelty-free skin and hair care solutions designed for the modern Asian market.</p>
-                            <a href="<?php echo site_url('/brands/luxe-organix'); ?>" class="btn-text">View Wholesale Catalogue →</a>
                         </div>
                     </div>
 
@@ -50,7 +49,6 @@
                         <div class="brand-info">
                             <h4>Madagascar Centella Specialists</h4>
                             <p>Award‑winning, hypoallergenic Korean skincare utilizing high‑quality Centella Asiatica from untouched nature.</p>
-                            <a href="<?php echo site_url('/brands/skin1004'); ?>" class="btn-text">View Wholesale Catalogue →</a>
                         </div>
                     </div>
 
@@ -62,7 +60,6 @@
                         <div class="brand-info">
                             <h4>Traditional Hanbang Skincare</h4>
                             <p>Reinterpreting traditional Korean skincare methods with modern formulations for deep hydration and radiance.</p>
-                            <a href="<?php echo site_url('/brands/beauty-of-joseon'); ?>" class="btn-text">View Wholesale Catalogue →</a>
                         </div>
                     </div>
 
@@ -74,7 +71,6 @@
                         <div class="brand-info">
                             <h4>Heartleaf Soothing Care</h4>
                             <p>A leading Korean brand focused on pure, organic ingredients to calm irritated skin and restore balance.</p>
-                            <a href="<?php echo site_url('/brands/anua'); ?>" class="btn-text">View Wholesale Catalogue →</a>
                         </div>
                     </div>
 
@@ -86,7 +82,6 @@
                         <div class="brand-info">
                             <h4>Dermatological Solutions</h4>
                             <p>Science‑backed, highly effective skincare formulas targeting specific skin concerns with minimal ingredients.</p>
-                            <a href="<?php echo site_url('/brands/cosrx'); ?>" class="btn-text">View Wholesale Catalogue →</a>
                         </div>
                     </div>
 
@@ -100,17 +95,17 @@
         <div class="why-us-container">
             <div class="why-us-grid">
                 <div class="why-card">
-                    <div class="why-icon">����</div>
+                    <div class="why-icon">🏆</div>
                     <h3>Exclusive Distribution Rights</h3>
                     <p>Direct ties to luxury Asian brands mean authentic products and preferred wholesale pricing unavailable to general retailers.</p>
                 </div>
                 <div class="why-card">
-                    <div class="why-icon">����</div>
+                    <div class="why-icon">📦</div>
                     <h3>Reliable Supply Chain</h3>
                     <p>Streamlined logistics and inventory management ensure your shelves stay stocked with minimal lead time.</p>
                 </div>
                 <div class="why-card">
-                    <div class="why-icon">����</div>
+                    <div class="why-icon">🌍</div>
                     <h3>Regional Expertise</h3>
                     <p>Based in Bahrain, we understand the Middle Eastern and GCC market demands, regulations, and consumer preferences.</p>
                 </div>
@@ -124,36 +119,19 @@
             <h2 class="section-title">Our Product Categories</h2>
             <div class="categories-grid">
                 <div class="category-card">
-                    <div class="category-icon">����</div>
+                    <div class="category-icon">💧</div>
                     <h3>Korean Skincare</h3>
                     <p>10‑step routines, essences, serums, and moisturizers from the world's most innovative brands.</p>
                 </div>
                 <div class="category-card">
-                    <div class="category-icon">���</div>
+                    <div class="category-icon">🌸</div>
                     <h3>Japanese Beauty</h3>
                     <p>Traditional and modern formulations focusing on gentle, effective ingredients and timeless routines.</p>
                 </div>
                 <div class="category-card">
-                    <div class="category-icon">����</div>
+                    <div class="category-icon">🌿</div>
                     <h3>Philippine & Thai Brands</h3>
                     <p>Natural, herbal, and tropical‑inspired skincare leveraging local botanicals and centuries‑old remedies.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========== TESTIMONIALS / CASE STUDY ========== -->
-    <section class="landing-testimonials">
-        <div class="testimonials-container">
-            <h2 class="section-title">Trusted by Retailers Across the Region</h2>
-            <div class="testimonials-carousel">
-                <div class="testimonial-card">
-                    <p>"Partnering with Total Reliance has transformed our skincare aisle. Their product knowledge and delivery reliability are unmatched."</p>
-                    <cite>— Store Manager, Muscat, Oman</cite>
-                </div>
-                <div class="testimonial-card">
-                    <p>"The direct sourcing means we get fresh stock faster, and the wholesale pricing helps our margins significantly."</p>
-                    <cite>— Owner, Boutique Beauty Store, Doha, Qatar</cite>
                 </div>
             </div>
         </div>

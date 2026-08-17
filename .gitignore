@@ -1,0 +1,14 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node and build dependencies (if applicable)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Local environment configuration files if you use them
+.env
+
+.opencode/
+*.md
