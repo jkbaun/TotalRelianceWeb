@@ -1,0 +1,551 @@
+/* ===============================================================
+   TOTAL RELIANCE - ABOUT US PAGE STYLESHEET (about.css)
+   Designed to seamlessly align with global style.css & index.css
+=============================================================== */
+
+/* ---------------------------------------------------------------
+   1. HERO SECTION
+--------------------------------------------------------------- */
+.about-hero {
+  background: linear-gradient(135deg, #0a192f 0%, #112240 55%, #1e3a8a 100%);
+  border-bottom: 1px solid rgba(246, 139, 30, 0.15);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  padding: 5rem 8% 6rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(246, 139, 30, 0.15);
+  color: #f68b1e;
+  border: 1px solid rgba(246, 139, 30, 0.4);
+  padding: 0.5rem 1.2rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 1.5rem;
+}
+
+.hero-header {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.15;
+  margin-bottom: 1.8rem;
+  letter-spacing: -0.02em;
+}
+
+.hero-header span {
+  display: block;
+  color: #f68b1e;
+  font-size: 0.75em;
+  font-weight: 700;
+  margin-top: 0.4rem;
+}
+
+.hero-desc {
+  font-size: 1.15rem;
+  color: #cbd5e1;
+  line-height: 1.7;
+  margin-bottom: 2.5rem;
+  max-width: 750px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.btn-primary, .btn-secondary {
+  padding: 0.9rem 2rem;
+  border-radius: 50px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-primary {
+  background-color: #f68b1e;
+  color: #ffffff;
+  border: 1.5px solid #f68b1e;
+  box-shadow: 0 4px 15px rgba(246, 139, 30, 0.3);
+}
+
+.btn-primary:hover {
+  background-color: #d97706;
+  border-color: #d97706;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(246, 139, 30, 0.4);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1.5px solid rgba(255, 255, 255, 0.4);
+}
+
+.btn-secondary:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: #ffffff;
+  transform: translateY(-2px);
+}
+
+
+/* ---------------------------------------------------------------
+   2. GENERAL ABOUT SECTION LAYOUTS
+--------------------------------------------------------------- */
+.about-section {
+  padding: 6rem 8%;
+  background-color: #0a192f;
+  color: #ffffff;
+  border-bottom: 1px solid rgba(246, 139, 30, 0.1);
+}
+
+.about-section:nth-child(even) {
+  background-color: #0b1c35;
+}
+
+.about-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.about-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-right {
+  display: flex;
+  flex-direction: column;
+}
+
+.section-title {
+  font-size: 2.3rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 0.8rem;
+  border-left: 4px solid #f68b1e;
+  padding-left: 1.2rem;
+  letter-spacing: -0.02em;
+}
+
+.section-desc {
+  font-size: 1.05rem;
+  color: #cbd5e1;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+
+/* ---------------------------------------------------------------
+   3. MISSION & STATS SECTION
+--------------------------------------------------------------- */
+.about-icon {
+  width: 64px;
+  height: 64px;
+  background: rgba(246, 139, 30, 0.12);
+  border: 1px solid rgba(246, 139, 30, 0.3);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.about-title {
+  font-size: 2.3rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 1.2rem;
+  letter-spacing: -0.02em;
+}
+
+.about-text {
+  font-size: 1.05rem;
+  color: #cbd5e1;
+  line-height: 1.7;
+  margin-bottom: 1.2rem;
+}
+
+.about-text h3 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 1.2rem;
+  border-left: 4px solid #f68b1e;
+  padding-left: 1rem;
+}
+
+.about-section .about-right:has(.stat-item) {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.stat-item {
+  background: #112240;
+  border: 1px solid rgba(246, 139, 30, 0.2);
+  border-radius: 12px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-item:hover {
+  transform: translateY(-5px);
+  border-color: #f68b1e;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.stat-number {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #f68b1e;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: #94a3b8;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+
+/* ---------------------------------------------------------------
+   4. VALUES GRID SECTION
+--------------------------------------------------------------- */
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.value-card {
+  background: #112240;
+  border: 1px solid rgba(246, 139, 30, 0.15);
+  border-radius: 12px;
+  padding: 1.8rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(246, 139, 30, 0.5);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.value-circle {
+  width: 52px;
+  height: 52px;
+  background: rgba(246, 139, 30, 0.12);
+  border: 1px solid rgba(246, 139, 30, 0.3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.2rem;
+}
+
+.value-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.6rem;
+}
+
+.value-card p {
+  font-size: 0.92rem;
+  color: #94a3b8;
+  line-height: 1.6;
+}
+
+
+/* ---------------------------------------------------------------
+   5. PARTNERS & BRANDS SECTION
+--------------------------------------------------------------- */
+.brands-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  width: 100%;
+}
+
+.brand-card {
+  background: #112240;
+  border: 1px solid rgba(246, 139, 30, 0.15);
+  border-radius: 12px;
+  padding: 1.6rem 1.2rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.brand-card:hover {
+  transform: translateY(-4px);
+  border-color: #f68b1e;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.brand-icon {
+  width: 54px;
+  height: 54px;
+  background: rgba(246, 139, 30, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.brand-card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.3rem;
+}
+
+.brand-card p {
+  font-size: 0.88rem;
+  color: #94a3b8;
+  margin: 0.15rem 0;
+}
+
+.brand-card p:last-child {
+  color: #f68b1e;
+  font-weight: 600;
+  font-size: 0.8rem;
+  margin-top: 0.4rem;
+}
+
+
+/* ---------------------------------------------------------------
+   6. TEAM SECTION
+--------------------------------------------------------------- */
+.team-section .about-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.team-section .about-right {
+  text-align: center;
+  align-items: center;
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.team-section .section-title {
+  border-left: none;
+  padding-left: 0;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.8rem;
+  width: 100%;
+}
+
+.team-card {
+  background: #112240;
+  border: 1px solid rgba(246, 139, 30, 0.15);
+  border-radius: 12px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(246, 139, 30, 0.4);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.team-avatar {
+  width: 64px;
+  height: 64px;
+  background: rgba(246, 139, 30, 0.12);
+  border: 1px solid rgba(246, 139, 30, 0.3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.2rem;
+}
+
+.team-card h4 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.3rem;
+}
+
+.team-card p {
+  font-size: 0.9rem;
+  color: #f68b1e;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.team-card p:last-child {
+  color: #94a3b8;
+  font-size: 0.85rem;
+  font-weight: 400;
+  margin-bottom: 0;
+}
+
+
+/* ---------------------------------------------------------------
+   7. CTA SECTION
+--------------------------------------------------------------- */
+.cta-section {
+  background: linear-gradient(135deg, #0a192f 0%, #112240 50%, #1e3a8a 100%);
+  border-top: 1px solid rgba(246, 139, 30, 0.2);
+  border-bottom: 1px solid rgba(246, 139, 30, 0.2);
+  text-align: center;
+}
+
+.cta-section .about-inner {
+  display: flex;
+  justify-content: center;
+}
+
+.cta-section .about-left {
+  align-items: center;
+  max-width: 800px;
+}
+
+.cta-section .section-title {
+  border-left: none;
+  padding-left: 0;
+  font-size: 2.6rem;
+  margin-bottom: 1rem;
+}
+
+.cta-section .section-desc {
+  font-size: 1.15rem;
+  color: #cbd5e1;
+  margin-bottom: 2.2rem;
+}
+
+.cta-button a {
+  display: inline-block;
+  padding: 1rem 2.8rem;
+  background-color: #f68b1e;
+  color: #ffffff;
+  border: 1.5px solid #f68b1e;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(246, 139, 30, 0.3);
+}
+
+.cta-button a:hover {
+  background-color: #d97706;
+  border-color: #d97706;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(246, 139, 30, 0.4);
+}
+
+
+/* ---------------------------------------------------------------
+   8. RESPONSIVE MEDIA QUERIES
+--------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  .hero-header {
+    font-size: 2.8rem;
+  }
+
+  .about-inner {
+    gap: 2.5rem;
+  }
+
+  .brands-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 4rem 5% 5rem;
+    min-height: auto;
+  }
+
+  .hero-header {
+    font-size: 2.3rem;
+  }
+
+  .about-section {
+    padding: 4rem 5%;
+  }
+
+  .about-inner {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .about-section .about-right:has(.stat-item) {
+    grid-template-columns: 1fr;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .brands-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-primary, .btn-secondary {
+    width: 100%;
+    text-align: center;
+  }
+
+  .cta-section .section-title {
+    font-size: 2rem;
+  }
+}

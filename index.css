@@ -1,0 +1,728 @@
+/* ===============================================================
+   LANDING HERO (B2B FOCUS)
+================================================================ */
+
+.landing-hero {
+  background-color: #386dbd; /* Deep dark navy fallback */
+  border-bottom: 1px solid rgba(246, 139, 30, 0.15); /* Subtle gold border */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  
+  width: 100%; /* Changed from 85vw to ensure edge-to-edge layout */
+  min-height: 90vh;
+  
+  /* Rich Executive Gradient: Deep Navy to Royal Blue */
+  background: linear-gradient(135deg, #0a192f 0%, #112240 55%, #1e3a8a 100%);
+  display: flex;
+  align-items: center;
+  padding: 0rem 8% 6rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Restricts the text width so it remains easy to read */
+.hero-content-wrapper {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+}
+
+/* Small pre-heading badge */
+.hero-badge {
+  display: inline-block;
+  background: rgba(246, 139, 30, 0.15);
+  color: #f68b1e;
+  border: 1px solid rgba(246, 139, 30, 0.4);
+  padding: 0.5rem 1.2rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 1.5rem;
+}
+
+/* Main bold typography */
+.hero-header {
+  font-size: 3.8rem;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.1;
+  margin-bottom: 1.8rem;
+  letter-spacing: -0.02em;
+}
+
+/* Paragraph styling */
+.hero-content p {
+  font-size: 1.15rem;
+  color: #cbd5e1;
+  line-height: 1.7;
+  margin-bottom: 1.2rem;
+  max-width: 750px;
+}
+
+.hero-content p:last-of-type {
+  margin-bottom: 3rem;
+}
+
+.hero-content strong {
+  color: #ffffff;
+}
+
+/* Highlights the brand names in gold */
+.hero-content em {
+  color: #f68b1e; 
+  font-style: normal;
+  font-weight: 700;
+}
+
+/* Button Layout */
+.hero-actions {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+/* Buttons */
+.btn-primary, .btn-secondary {
+  padding: 1rem 2.2rem;
+  border-radius: 50px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+/* Solid gold button */
+.btn-primary {
+  background-color: #f68b1e;
+  color: #ffffff;
+  border: 1.5px solid #f68b1e;
+  box-shadow: 0 4px 15px rgba(246, 139, 30, 0.3);
+}
+
+.btn-primary:hover {
+  background-color: #d97706;
+  border-color: #d97706;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(246, 139, 30, 0.4);
+}
+
+/* Transparent outline button */
+.btn-secondary {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1.5px solid rgba(255, 255, 255, 0.4);
+}
+
+.btn-secondary:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: #ffffff;
+}
+
+/* Abstract background glow element to add depth */
+.glow-orb {
+  position: absolute;
+  right: -5%;
+  bottom: 0%;
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(circle, rgba(246, 139, 30, 0.12) 0%, rgba(0,0,0,0) 70%);
+  border-radius: 50%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Responsive Scaling for smaller screens */
+@media (max-width: 768px) {
+  .hero-header {
+    font-size: 2.5rem;
+  }
+  .hero-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .btn-primary, .btn-secondary {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+
+/* ===============================================================
+   BRAND SHOWCASE (EXCLUSIVE & TRUSTED)
+================================================================ */
+
+.landing-brands {
+  background-color: #0a192f; /* Blends perfectly from the hero gradient */
+  padding: 6rem 8%;
+  color: #ffffff;
+}
+
+.brands-container {
+  margin-bottom: 5rem;
+}
+
+.brands-header {
+  margin-bottom: 2.5rem;
+  max-width: 800px;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 0.8rem;
+  border-left: 5px solid #f68b1e;
+  padding-left: 1.2rem;
+  letter-spacing: -0.02em;
+}
+
+.section-desc {
+  font-size: 1.1rem;
+  color: #cbd5e1;
+  padding-left: 1.5rem;
+  line-height: 1.6;
+}
+
+/* --- Side-Scrolling Carousel Layout --- */
+.carousel-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.brand-carousel {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 2rem; /* Creates space for the custom scrollbar */
+  scrollbar-width: thin; /* For Firefox */
+  scrollbar-color: #f68b1e #112240; /* For Firefox */
+}
+
+/* Custom Webkit Scrollbar for Chrome/Safari */
+.brand-carousel::-webkit-scrollbar {
+  height: 8px;
+}
+.brand-carousel::-webkit-scrollbar-track {
+  background: #112240;
+  border-radius: 10px;
+}
+.brand-carousel::-webkit-scrollbar-thumb {
+  background-color: #f68b1e;
+  border-radius: 10px;
+}
+
+/* --- Individual Brand Cards --- */
+.brand-card {
+  /* Flex settings allow 3 cards visible at a time on desktop, shrinking for smaller screens */
+  flex: 0 0 calc(33.333% - 1.33rem); 
+  min-width: 320px; 
+  background: #112240;
+  border: 1px solid rgba(246, 139, 30, 0.15);
+  border-radius: 12px;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  overflow: hidden;
+}
+
+.brand-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  border-color: rgba(246, 139, 30, 0.5);
+}
+
+/* Card Header (Logo Area) */
+.brand-logo {
+  background: #ffffff;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 2px solid #f68b1e;
+}
+
+/* Fallback styling for when actual brand logo images aren't uploaded yet */
+.brand-logo h3 {
+  color: #0b1c35;
+  font-size: 1.8rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0;
+}
+
+.brand-logo img {
+  max-width: 75%;
+  max-height: 75%;
+  object-fit: contain;
+}
+
+/* Card Body */
+.brand-info {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* Pushes the button to the bottom */
+}
+
+.brand-info h4 {
+  font-size: 1.25rem;
+  margin-bottom: 0.8rem;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.brand-info p {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  flex-grow: 1;
+}
+
+/* Text-Based Call to Action */
+.btn-text {
+  color: #f68b1e;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-text:hover {
+  color: #ffffff;
+  transform: translateX(4px);
+}
+
+/* Responsive Scaling for Tablets and Mobile */
+@media (max-width: 1024px) {
+  .brand-card {
+    flex: 0 0 calc(50% - 1rem); /* 2 items visible */
+  }
+}
+
+@media (max-width: 768px) {
+  .landing-brands {
+    padding: 4rem 5%;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .brand-card {
+    flex: 0 0 85%; /* 1 item visible, hints at scrolling */
+    min-width: unset;
+  }
+}
+
+
+/* ===============================================================
+   WHY CHOOSE US
+================================================================ */
+
+.landing-why-us {
+  padding: 6rem 8%;
+  background-color: #0b1c35;
+}
+
+.why-us-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.why-us-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.why-card {
+  background: #112240;
+  border: 1px solid rgba(246, 139, 30, 0.15);
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.why-icon {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 1.5rem;
+  color: #f68b1e;
+}
+
+.why-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.8rem;
+  color: #ffffff;
+}
+
+.why-card p {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* ===============================================================
+   CATEGORIES
+================================================================ */
+
+.landing-categories {
+  padding: 6rem 8%;
+  background-color: #0a192f;
+}
+
+.categories-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.category-card {
+  background: #112240;
+  border: 1px solid rgba(246, 139, 30, 0.15);
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.category-icon {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 1.5rem;
+  color: #f68b1e;
+}
+
+.category-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.8rem;
+  color: #ffffff;
+}
+
+.category-card p {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* ===============================================================
+   TESTIMONIALS
+================================================================ */
+
+.landing-testimonials {
+  padding: 6rem 8%;
+  background-color: #0b1c35;
+}
+
+.testimonials-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.testimonials-carousel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.testimonial-card {
+  background: #112240;
+  border: 1px solid rgba(246, 139, 30, 0.15);
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.testimonial-card p {
+  color: #cbd5e1;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.testimonial-card cite {
+  color: #f68b1e;
+  font-weight: 700;
+  display: block;
+  margin-top: 1rem;
+}
+
+/* ===============================================================
+   CTA
+================================================================ */
+
+.landing-cta {
+  padding: 6rem 8%;
+  background: linear-gradient(135deg, #0a192f 0%, #1e3a8a 100%);
+  border-top: 1px solid rgba(246, 139, 30, 0.2);
+  border-bottom: 1px solid rgba(246, 139, 30, 0.2);
+}
+
+.cta-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.cta-badge {
+  display: inline-block;
+  background: rgba(246, 139, 30, 0.15);
+  color: #f68b1e;
+  border: 1px solid rgba(246, 139, 30, 0.4);
+  padding: 0.5rem 1.2rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.cta-wrapper h2 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+.cta-wrapper p {
+  color: #cbd5e1;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.cta-button {
+  padding: 1rem 2.8rem;
+  background-color: #f68b1e;
+  color: #ffffff;
+  border: 1.5px solid #f68b1e;
+  border-radius: 50px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: #d97706;
+  border-color: #d97706;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(246, 139, 30, 0.4);
+}
+
+/* ===============================================================
+   FOOTER STYLING (existing)
+================================================================ */
+
+/* Base Footer Shell */
+.site-footer {
+  background-color: #0b1c35; /* Deep corporate navy matching header */
+  width: 100%;
+  padding: 4rem 2rem 2.5rem;
+  border-top: 1px solid rgba(246, 139, 30, 0.2); /* Gold top border accent */
+  border-bottom: none;
+  box-shadow: none;
+}
+
+/* 3-Column Grid + Full Width Bottom Bar */
+.footer-inner {
+  max-width: 85%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1.2fr 1fr;
+  gap: 3rem;
+}
+
+/* Column Titles */
+.footer-title {
+  color: #f68b1e; /* Brand Gold */
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin-bottom: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Override Logo Title sizing in Footer */
+.footer-title.brand-lockup {
+  margin-bottom: 1.2rem;
+}
+.footer-title .text-total {
+  font-size: 1.2rem;
+}
+.footer-title .text-reliance {
+  font-size: 1.2rem;
+}
+
+/* General Footer Items & Typography */
+.footer-item {
+  color: #94a3b8; /* Slate light grey for contrast */
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 0.7rem;
+}
+
+.footer-desc {
+  max-width: 320px;
+}
+
+/* Footer Links */
+.footer-item a {
+  color: #94a3b8;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.footer-item a:hover {
+  color: #f68b1e;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.6rem;
+}
+
+.footer-links a {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.03em;
+  transition: color 0.25s ease;
+}
+
+.footer-links a:hover {
+  color: #f68b1e;
+}
+
+/* Bottom Copyright & Legal Bar */
+.footer-bottom {
+  grid-column: 1 / -1; /* Forces bottom bar to span across all 3 grid columns */
+  margin-top: 1rem;
+  padding-top: 1.8rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+.footer-legal {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.footer-legal a {
+  color: #64748b;
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.footer-legal a:hover {
+  color: #ffffff;
+}
+
+/* Responsive adjustment for tablet/mobile */
+@media (max-width: 768px) {
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .footer-bottom {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+}
+
+
+
+
+/* WooCommerce My Account Dark Navy Container */
+.woocommerce-account .woocommerce {
+    background-color: #112240;
+    border: 1px solid rgba(246, 139, 30, 0.2);
+    border-radius: 16px;
+    padding: 3rem;
+    color: #ffffff;
+    max-width: 1000px;
+    margin: 4rem auto;
+}
+
+.woocommerce-account .woocommerce h2 {
+    color: #ffffff;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+    border-left: 4px solid #f68b1e;
+    padding-left: 1rem;
+}
+
+.woocommerce-account label {
+    color: #cbd5e1;
+    font-weight: 600;
+}
+
+/* Style Form Inputs */
+.woocommerce form .form-row input.input-text {
+    background-color: #f8fafc;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 0.8rem 1rem;
+    color: #0f172a;
+}
+
+/* Style Login & Register Submit Buttons */
+.woocommerce button.button.woocommerce-form-login__submit,
+.woocommerce button.button.woocommerce-form-register__submit {
+    background: linear-gradient(135deg, #f68b1e 0%, #d97706 100%) !important;
+    color: #ffffff !important;
+    border-radius: 50px !important;
+    padding: 0.9rem 2rem !important;
+    font-weight: 700 !important;
+    border: none !important;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.woocommerce button.button:hover {
+    transform: translateY(-2px);
+}
