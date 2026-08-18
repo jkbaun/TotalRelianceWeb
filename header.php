@@ -8,6 +8,7 @@
     <?php wp_head(); ?>
 </head>
 <body <?php body_class(); ?> >
+    <div class="scroll-progress"></div>
     <header id="masthead" class="site-header">
     <div class="header-inner">
         <!-- Logo Lockup: Icon on the left, stacked text on the right -->

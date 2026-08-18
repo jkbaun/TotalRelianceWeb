@@ -1,13 +1,34 @@
 /* ===============================================================
-   HEADER & NAVBAR STYLING
+   HEADER & NAVBAR STYLING (Sticky Frosted Glass)
 =============================================================== */
 
-.site-header, .site-footer {
-  background-color: #0b1c35 !important; /* Deep dark navy matching the image */
+.site-header {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1000 !important;
+  background: rgba(11, 28, 53, 0.88) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
   width: 100% !important;
   padding: 1rem 2rem !important;
   border-bottom: 1px solid rgba(246, 139, 30, 0.15) !important;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+  transition: padding 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease !important;
+}
+
+.site-header.scrolled {
+  padding: 0.65rem 2rem !important;
+  background: rgba(8, 18, 33, 0.96) !important;
+  border-bottom-color: rgba(246, 139, 30, 0.35) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+}
+
+.site-footer {
+  background-color: #0b1c35 !important; /* Deep dark navy matching the image */
+  width: 100% !important;
+  padding: 4rem 2rem 2.5rem !important;
+  border-top: 1px solid rgba(246, 139, 30, 0.2) !important;
+  box-shadow: none !important;
 }
 
 .header-inner {
@@ -318,4 +339,115 @@
 
 .woocommerce button.button:hover {
     transform: translateY(-2px);
+}
+
+/* ===============================================================
+   REVEAL ANIMATION CSS - Synchronized with animations.js IntersectionObserver
+   Elements with .reveal class are initially hidden and fade/slide in when scrolled into view
+   =============================================================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s ease cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Specific reveal variations */
+.reveal-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s ease cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reveal-left {
+    opacity: 0;
+    transform: translateX(-30px);
+    transition: opacity 0.6s ease cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s ease cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-left.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.reveal-right {
+    opacity: 0;
+    transform: translateX(30px);
+    transition: opacity 0.6s ease cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s ease cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-right.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.reveal-fade {
+    opacity: 0;
+    transition: opacity 0.6s ease cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-fade.visible {
+    opacity: 1;
+}
+
+/* ===============================================================
+   SCROLL PROGRESS BAR & BACK TO TOP BUTTON
+   =============================================================== */
+
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #f68b1e 0%, #fbbf24 100%);
+    z-index: 9999;
+    width: 0%;
+    transition: width 0.1s linear;
+    box-shadow: 0 0 10px rgba(246, 139, 30, 0.6);
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #112240;
+    border: 1.5px solid #f68b1e;
+    color: #f68b1e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease, background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    cursor: pointer;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background: #f68b1e;
+    color: #ffffff;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(246, 139, 30, 0.45);
 }

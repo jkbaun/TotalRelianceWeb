@@ -19,7 +19,7 @@ get_header();
             <form action="#" method="POST" class="contact-form">
                 <div class="form-group">
                     <label>Store / Company Name</label>
-                    <input type="text" class="form-control" placeholder="Your Business Name">
+                    <input type="text" class="form-control" placeholder="Your Business Name" required>
                 </div>
                 <div class="form-group">
                     <label>Contact Person</label>
@@ -27,7 +27,7 @@ get_header();
                 </div>
                 <div class="form-group">
                     <label>Email Address</label>
-                    <input type="email" class="form-control" placeholder="you@company.com">
+                    <input type="email" class="form-control" placeholder="you@company.com" required>
                 </div>
                 <div class="form-group">
                     <label>Brands of Interest</label>
@@ -58,8 +58,7 @@ get_header();
                 <div class="info-icon">✉️</div>
                 <div class="info-text">
                     <h3>Contact Email</h3>
-                    <!-- Email ported from your previous version -->
-                    <p>contact@totalreliance.me</p>
+                    <p data-copy="contact@totalreliance.me" style="cursor: pointer;" title="Click to copy">contact@totalreliance.me</p>
                 </div>
             </div>
 
