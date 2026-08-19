@@ -44,11 +44,11 @@
             </div>
 
             <a href="<?php echo site_url('/contact-us'); ?>" class="nav-link btn-header-cta <?php echo is_page('contact-us') ? 'active' : ''; ?>">BECOME A PARTNER</a>
-            <?php if ( is_user_logged_in() ) : ?>
+            <!-- <?php if ( is_user_logged_in() ) : ?>
                 <a href="<?php echo esc_url( wc_get_page_permalink( 'myaccount' ) ); ?>" class="nav-link btn-header-cta">MY DASHBOARD</a>
             <?php else : ?>
                 <a href="<?php echo esc_url( wc_get_page_permalink( 'myaccount' ) ); ?>" class="nav-link">PARTNER LOGIN</a>
-            <?php endif; ?>
+            <?php endif; ?> -->
         </nav>
     </div>
 </header>

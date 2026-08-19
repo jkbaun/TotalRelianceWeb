@@ -19,7 +19,7 @@
              </div>
              
              <!-- Floating Interactive B2B Trust Card -->
-             <div class="hero-visual-wrapper reveal" data-delay="350">
+             <!-- <div class="hero-visual-wrapper reveal" data-delay="350">
                  <div class="hero-trust-card">
                      <div class="trust-card-header">
                          <div class="pulse-wrapper">
@@ -55,8 +55,8 @@
                      <div class="trust-card-footer">
                          <span class="verified-icon">🛡️</span>
                          <span>Direct Manufacturer Ties • Zero Middlemen</span>
-                     </div>
-                 </div>
+                     </div> -->
+                 <!-- </div> -->
              </div>
          </div>
          <div class="glow-orb parallax-bg" data-parallax-speed="0.3"></div>

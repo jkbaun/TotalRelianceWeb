@@ -4,19 +4,19 @@
 
 .landing-hero {
   background-color: #386dbd; /* Deep dark navy fallback */
-  border-bottom: 1px solid rgba(246, 139, 30, 0.15); /* Subtle gold border */
+  
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
   
   width: 100%; /* Changed from 85vw to ensure edge-to-edge layout */
   min-height: 90vh;
   
 /* Rich Executive Gradient: Deep Navy to Royal Blue */
-background: linear-gradient(135deg, #0a192f 0%, #112240 55%, #1e3a8a 100%);
-display: flex;
-align-items: center;
-padding: 0rem 8% 6rem;
-position: relative;
-overflow: hidden;
+  background: linear-gradient(135deg, #0a192f 0%, #112240 55%, #1e3a8a 100%);
+  display: flex;
+  align-items: center;
+  padding: 0rem 8% 12rem;
+  position: relative;
+  overflow: hidden;
 }
 
 .landing-hero::before, .about-hero::before, .contact-hero::before {
@@ -189,33 +189,46 @@ overflow: hidden;
 ================================================================ */
 
 .landing-brands {
-  background-color: #0a192f; /* Blends perfectly from the hero gradient */
-  padding: 6rem 8%;
-  color: #ffffff;
+  background: #f6f5f2;
+  color: #334155;
 }
 
 .brands-container {
-  margin-bottom: 5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 6rem 0;
 }
 
 .brands-header {
-  margin-bottom: 2.5rem;
-  max-width: 800px;
+  max-width: 760px;
+  margin-bottom: 3rem;
 }
 
-.section-title {
+.brands-header .section-title {
+  border-left: none;
+  padding-left: 0;
+  margin-bottom: 1rem;
+}
+
+
+.brands-header .section-desc {
+  padding-left: 0;
+  max-width: 680px;
+}
+
+/* .section-title {
   font-size: 2.5rem;
   font-weight: 800;
-  color: #ffffff;
+  color: #0b1c35;
   margin-bottom: 0.8rem;
   border-left: 5px solid #f68b1e;
   padding-left: 1.2rem;
   letter-spacing: -0.02em;
-}
+} */
 
 .section-desc {
   font-size: 1.1rem;
-  color: #cbd5e1;
+  color: #475569;
   padding-left: 1.5rem;
   line-height: 1.6;
 }
