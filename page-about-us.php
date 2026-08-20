@@ -1,299 +1,91 @@
 <?php get_header(); ?>
 
-<main class="homepage-main about-us">
-    <!-- Hero Section -->
-    <section class="about-hero" id="about-hero">
-        <div class="about-hero-inner">
-            <span class="hero-badge">About Total Reliance</span>
-            <h1 class="hero-header">Why Total Reliance? <span>Trusted Wholesale Partners</span></h1>
-            <p class="hero-desc">A Bahrain-based B2B wholesale distributor, we bridge luxury Asian skincare brands with retailers across the Middle East. Since 2015, we've built a trusted relationship with exclusive brands, ensuring authentic products and preferred pricing.</p>
-            <div class="hero-actions">
-                <a href="<?php echo site_url('/contact-us'); ?>" class="btn-primary">Request a Wholesale Catalogue</a>
-                <a href="<?php echo site_url('/brands'); ?>" class="btn-secondary">Explore Our Brands</a>
-            </div>
-        </div>
-    </section>
+<main class="homepage-main about-us about-page-v2">
 
-    <!-- Mission Section -->
-    <section class="about-section">
-        <div class="about-inner">
-            <div class="about-left">
-                <div class="about-icon">
-                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#f68b1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="10"/>
-                        <path d="M12 6v6l4 2"/>
-                    </svg>
-                </div>
-                <h2 class="about-title">Our Mission</h2>
-                <p class="about-text">Total Reliance is a Bahrain-based wholesale distributor dedicated to bringing premium Asian skincare products directly to B2B retailers. We've built our reputation on three core principles: authenticity, reliability, and transparency.</p>
-                <p class="about-text">Every product we distribute is verified through our direct manufacturer partnerships and rigorous quality checks. No middlemen. No compromises. Just pure, genuine skincare from the source.</p>
-            </div>
-            <div class="about-right">
-                <div class="stat-item">
-                    <div class="stat-number" data-count="5">5+</div>
-                    <div class="stat-label">Years of Experience</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number" data-count="50">50+</div>
-                    <div class="stat-label">Premium Brands</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number" data-count="100">100+</div>
-                    <div class="stat-label">Retail Partners</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number" data-count="100">100%</div>
-                    <div class="stat-label">Authenticity Guaranteed</div>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="about-v2-hero" id="about-hero">
+  <div class="about-v2-hero-grid">
+    <div class="about-v2-hero-copy">
+      <span class="about-eyebrow reveal" data-delay="0">About Total Reliance</span>
+      <h1 class="about-v2-title reveal" data-delay="80">The company behind<br><em>the distribution.</em></h1>
+      <p class="about-v2-lead reveal" data-delay="160">A Bahrain-based B2B wholesale distributor connecting selected Asian beauty brands with retailers across the Middle East.</p>
+      <div class="about-v2-meta reveal" data-delay="240"><span>Bahrain</span><i></i><span>GCC</span><i></i><span>Wholesale Distribution</span></div>
+      <div class="about-v2-actions reveal" data-delay="320">
+        <a href="<?php echo site_url('/contact-us'); ?>" class="about-v2-btn about-v2-btn-primary">Work With Us <span>→</span></a>
+        <a href="<?php echo site_url('/brands'); ?>" class="about-v2-text-link">View Our Brands <span>↗</span></a>
+      </div>
+    </div>
+    <div class="about-v2-hero-aside reveal" data-delay="180">
+      <div class="about-v2-orbit" aria-hidden="true"><span class="orbit-ring orbit-ring-one"></span><span class="orbit-ring orbit-ring-two"></span><span class="orbit-ring orbit-ring-three"></span><span class="orbit-core">TR</span></div>
+      <div class="about-v2-hero-note"><span>Our role</span><strong>Brand → Distribution → Retail</strong><p>We focus on the commercial relationship between the brands we represent and the retailers we support.</p></div>
+    </div>
+  </div>
+</section>
 
-    <!-- Our Values Section -->
-    <section class="about-section">
-        <div class="about-inner">
-            <div class="about-right">
-                <div class="values-grid">
-                    <div class="value-card">
-                        <div class="value-circle">
-                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#f68b1e" stroke-width="1.5">
-                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
-                                <path d="M2 17l10 5 10-5"/>
-                                <path d="M2 12l10 5 10-5"/>
-                            </svg>
-                        </div>
-                        <h3>Authenticity</h3>
-                        <p>Every product we distribute is directly sourced from manufacturer partners. No counterfeits, no compromise.</p>
-                    </div>
-                    <div class="value-card">
-                        <div class="value-circle">
-                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#f68b1e" stroke-width="1.5">
-                                <path d="M12 2v20M2 12h20"/>
-                                <circle cx="12" cy="12" r="5"/>
-                            </svg>
-                        </div>
-                        <h3>Reliability</h3>
-                        <p>24/7 logistics, real-time tracking, and guaranteed delivery timelines for all wholesale orders.</p>
-                    </div>
-                    <div class="value-card">
-                        <div class="value-circle">
-                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#f68b1e" stroke-width="1.5">
-                                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
-                            </svg>
-                        </div>
-                        <h3>Transparency</h3>
-                        <p>Full supply chain visibility. No hidden fees, no margin markup. You'll see every step of our process.</p>
-                    </div>
-                    <div class="value-card">
-                        <div class="value-circle">
-                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#f68b1e" stroke-width="1.5">
-                                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
-                                <circle cx="9" cy="7" r="4"/>
-                                <path d="M23 21v-2a4 4 0 00-3-3.87"/>
-                                <path d="M16 3.13a4 4 0 010 7.75"/>
-                            </svg>
-                        </div>
-                        <h3>Innovation</h3>
-                        <p>We stay ahead of trends with exclusive access to new formulations and emerging brands before they hit the market.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="about-left">
-                <div class="about-text">
-                    <h3>Why Choose Total Reliance?</h3>
-                    <p>As a leading B2B wholesale distributor in the Gulf region, we've been serving retailers since 2015. Our partnership with over 50 premium Asian skincare brands has allowed us to build the most trusted distribution channel in the Middle East.</p>
-                    <p>When you partner with Total Reliance, you're not just getting products — you're getting a dedicated wholesale partner who understands your business needs. From initial consultation to ongoing supply management, we're with you every step of the way.</p>
-                    <p>Our Bahrain headquarters operates as a full-service distribution center, handling everything from inventory management to last-mile delivery. We've handled over 100 retail partners across the GCC, and our track record speaks for itself.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="about-v2-snapshot">
+  <div class="about-v2-container">
+    <div class="snapshot-label reveal">At a glance</div>
+    <div class="snapshot-grid">
+      <div class="snapshot-item reveal" data-delay="60"><span class="snapshot-kicker">Founded</span><strong>2015</strong><span class="snapshot-detail">Bahrain-based operations</span></div>
+      <div class="snapshot-item reveal" data-delay="120"><span class="snapshot-kicker">Focus</span><strong>B2B</strong><span class="snapshot-detail">Wholesale distribution</span></div>
+      <div class="snapshot-item reveal" data-delay="180"><span class="snapshot-kicker">Market</span><strong>GCC</strong><span class="snapshot-detail">Regional retail support</span></div>
+      <div class="snapshot-item reveal" data-delay="240"><span class="snapshot-kicker">Approach</span><strong>Direct</strong><span class="snapshot-detail">Brand relationships</span></div>
+    </div>
+  </div>
+</section>
 
-    <!-- Our Partners Section -->
-    <section class="about-section">
-        <div class="about-inner">
-            <div class="about-left">
-                <div class="about-icon">
-                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#f68b1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
-                        <path d="M2 17l10 5 10-5"/>
-                        <path d="M2 12l10 5 10-5"/>
-                    </svg>
-                </div>
-                <h2 class="section-title">Our Trusted Partners</h2>
-                <p class="section-desc">We work with exclusive brands across the region, ensuring each partner meets our strict quality and authenticity standards.</p>
-            </div>
-            <div class="brands-grid">
-                <div class="brand-card">
-                    <div class="brand-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#f68b1e" stroke-width="1.5">
-                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10"/>
-                            <path d="M12 2c3 3 5 6 5 10s-2 7-5 10"/>
-                            <circle cx="12" cy="12" r="3"/>
-                        </svg>
-                    </div>
-                    <h3>Luxe Organix</h3>
-                    <p>Philippine Skincare</p>
-                    <p>2022</p>
-                </div>
-                <div class="brand-card">
-                    <div class="brand-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#f68b1e" stroke-width="1.5">
-                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10"/>
-                            <path d="M12 2c3 3 5 6 5 10s-2 7-5 10"/>
-                            <circle cx="12" cy="12" r="3"/>
-                        </svg>
-                    </div>
-                    <h3>SKIN1004</h3>
-                    <p>Korean Skincare</p>
-                    <p>2023</p>
-                </div>
-                <div class="brand-card">
-                    <div class="brand-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#f68b1e" stroke-width="1.5">
-                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10"/>
-                            <path d="M12 2c3 3 5 6 5 10s-2 7-5 10"/>
-                            <circle cx="12" cy="12" r="3"/>
-                        </svg>
-                    </div>
-                    <h3>Beauty of Joseon</h3>
-                    <p>Korean Skincare</p>
-                    <p>2021</p>
-                </div>
-                <div class="brand-card">
-                    <div class="brand-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#f68b1e" stroke-width="1.5">
-                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10"/>
-                            <path d="M12 2c3 3 5 6 5 10s-2 7-5 10"/>
-                            <circle cx="12" cy="12" r="3"/>
-                        </svg>
-                    </div>
-                    <h3>ANUA</h3>
-                    <p>Korean Skincare</p>
-                    <p>2024</p>
-                </div>
-                <div class="brand-card">
-                    <div class="brand-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#f68b1e" stroke-width="1.5">
-                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10"/>
-                            <path d="M12 2c3 3 5 6 5 10s-2 7-5 10"/>
-                            <circle cx="12" cy="12" r="3"/>
-                        </svg>
-                    </div>
-                    <h3>COSRX</h3>
-                    <p>Thai Skincare</p>
-                    <p>2022</p>
-                </div>
-                <div class="brand-card">
-                    <div class="brand-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#f68b1e" stroke-width="1.5">
-                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10"/>
-                            <path d="M12 2c3 3 5 6 5 10s-2 7-5 10"/>
-                            <circle cx="12" cy="12" r="3"/>
-                        </svg>
-                    </div>
-                    <h3>Dr. Jart+</h3>
-                    <p>Korean Skincare</p>
-                    <p>2023</p>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="about-v2-story">
+  <div class="about-v2-container story-grid">
+    <div class="story-heading reveal"><span class="about-eyebrow">The company</span><h2>Great brands need<br><em>great distribution.</em></h2></div>
+    <div class="story-copy">
+      <p class="story-lead reveal" data-delay="100">Total Reliance was established to connect Asian beauty brands with the growing GCC retail market.</p>
+      <p class="reveal" data-delay="160">Our role sits between the brands we represent and the retailers who bring them to consumers. We focus on authentic sourcing, dependable supply, regional understanding, and long-term wholesale relationships.</p>
+      <p class="reveal" data-delay="220">From initial brand access through ongoing supply management, our goal is simple: make it easier for retailers to build dependable ranges around brands they can trust.</p>
+      <div class="story-signature reveal" data-delay="280"><span class="signature-line"></span><span>Brand access · Supply · Regional support</span></div>
+    </div>
+  </div>
+</section>
 
-    <!-- Team Section -->
-    <section class="about-section team-section">
-        <div class="about-inner">
-            <div class="about-right">
-                <h3 class="section-title">Meet Our Team</h3>
-                <p class="section-desc">Our experienced team brings expertise in Asian skincare distribution, regional market knowledge, and B2B relationships.</p>
-            </div>
-            <div class="team-grid">
-                <div class="team-card">
-                    <div class="team-avatar">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#f68b1e" stroke-width="1.5">
-                            <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
-                            <circle cx="12" cy="7" r="4"/>
-                        </svg>
-                    </div>
-                    <h4>Ahmed Al-Rashid</h4>
-                    <p>Founder & CEO</p>
-                    <p>10+ years in skincare distribution</p>
-                </div>
-                <div class="team-card">
-                    <div class="team-avatar">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#f68b1e" stroke-width="1.5">
-                            <path d="M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
-                            <circle cx="8.5" cy="7" r="4"/>
-                            <line x1="20" y1="22" x2="20" y2="14"/>
-                        </svg>
-                    </div>
-                    <h4>Fatima Al-Mansouri</h4>
-                    <p>Head of Partnerships</p>
-                    <p>15+ years in B2B skincare</p>
-                </div>
-                <div class="team-card">
-                    <div class="team-avatar">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#f68b1e" stroke-width="1.5">
-                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
-                            <path d="M2 17l10 5 10-5"/>
-                            <path d="M2 12l10 5 10-5"/>
-                        </svg>
-                    </div>
-                    <h4>Omar Hassan</h4>
-                    <p>Logistics Director</p>
-                    <p>8+ years in supply chain management</p>
-                </div>
-                <div class="team-card">
-                    <div class="team-avatar">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#f68b1e" stroke-width="1.5">
-                            <path d="M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
-                            <circle cx="8.5" cy="7" r="4"/>
-                            <line x1="20" y1="22" x2="20" y2="14"/>
-                        </svg>
-                    </div>
-                    <h4>Maria Chen</h4>
-                    <p>Regional Manager – GCC</p>
-                    <p>12+ years in the Gulf market</p>
-                </div>
-                <div class="team-card">
-                    <div class="team-avatar">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#f68b1e" stroke-width="1.5">
-                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
-                            <path d="M2 17l10 5 10-5"/>
-                            <path d="M2 12l10 5 10-5"/>
-                        </svg>
-                    </div>
-                    <h4>Youssef Al-Mansoori</h4>
-                    <p>Quality Assurance</p>
-                    <p>9+ years in cosmetics manufacturing</p>
-                </div>
-                <div class="team-card">
-                    <div class="team-avatar">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#f68b1e" stroke-width="1.5">
-                            <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
-                            <polyline points="22 4 12 14.01 9 11.01"/>
-                        </svg>
-                    </div>
-                    <h4>Sarah Kim</h4>
-                    <p>Digital Marketing Lead</p>
-                    <p>6+ years in B2B brand building</p>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="about-v2-process">
+  <div class="about-v2-container">
+    <div class="process-heading reveal">
+      <div><span class="about-eyebrow about-eyebrow-dark">How we work</span><h2>From brand<br><em>to shelf.</em></h2></div>
+      <p>A distribution partner should do more than move products. Our approach is built around the practical needs of wholesale retailers.</p>
+    </div>
+    <div class="process-list">
+      <article class="process-step reveal" data-delay="80"><div class="process-number">01</div><div class="process-main"><span class="process-label">Connect</span><h3>Direct brand relationships</h3><p>We work with selected Asian beauty brands to establish authentic, dependable wholesale access.</p></div><span class="process-arrow">↗</span></article>
+      <article class="process-step reveal" data-delay="140"><div class="process-number">02</div><div class="process-main"><span class="process-label">Source</span><h3>Authentic products</h3><p>Products are sourced through our manufacturer relationships with a focus on authenticity and quality.</p></div><span class="process-arrow">↗</span></article>
+      <article class="process-step reveal" data-delay="200"><div class="process-number">03</div><div class="process-main"><span class="process-label">Distribute</span><h3>Reliable regional supply</h3><p>Our Bahrain base supports the logistics and inventory side of wholesale distribution across the GCC.</p></div><span class="process-arrow">↗</span></article>
+      <article class="process-step reveal" data-delay="260"><div class="process-number">04</div><div class="process-main"><span class="process-label">Support</span><h3>Long-term retail partnerships</h3><p>We stay involved beyond the first order, supporting retailers as their ranges and requirements evolve.</p></div><span class="process-arrow">↗</span></article>
+    </div>
+  </div>
+</section>
 
-    <!-- CTA Section -->
-    <section class="about-section cta-section">
-        <div class="about-inner">
-            <div class="about-left">
-                <h2 class="section-title">Ready to Partner with Us?</h2>
-                <p class="section-desc">Join the leading B2B wholesale distribution network in the GCC. Request your wholesale catalogue and exclusive pricing.</p>
-                <div class="cta-button">
-                    <a href="<?php echo site_url('/contact-us'); ?>">Request Access →</a>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="about-v2-principles">
+  <div class="about-v2-container">
+    <div class="principles-heading reveal"><span class="about-eyebrow">What matters to us</span><h2>Built on a few<br><em>simple principles.</em></h2></div>
+    <div class="principles-grid">
+      <article class="principle reveal" data-delay="80"><span>01</span><h3>Authenticity</h3><p>Direct manufacturer partnerships and quality checks help keep the products we distribute genuine.</p></article>
+      <article class="principle reveal" data-delay="140"><span>02</span><h3>Reliability</h3><p>Wholesale relationships depend on consistent supply, clear communication, and dependable logistics.</p></article>
+      <article class="principle reveal" data-delay="200"><span>03</span><h3>Transparency</h3><p>We aim for clear relationships across sourcing, pricing, supply, and ongoing wholesale support.</p></article>
+      <article class="principle reveal" data-delay="260"><span>04</span><h3>Regional Knowledge</h3><p>Being based in Bahrain keeps our work grounded in the needs of GCC retailers and the regional market.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="about-v2-partners">
+  <div class="about-v2-container partners-row">
+    <div class="partners-copy reveal"><span class="about-eyebrow">Our portfolio</span><h2>Brands are only<br><em>part of the story.</em></h2><p>We selectively represent Asian beauty brands that align with the needs of retailers in the region.</p></div>
+    <div class="partners-visual reveal" data-delay="120" aria-hidden="true"><span class="partner-word">LUXE</span><span class="partner-word">SKIN1004</span><span class="partner-word">ANUA</span><span class="partner-word">COSRX</span><span class="partner-word">BOJ</span></div>
+    <a href="<?php echo site_url('/brands'); ?>" class="about-v2-outline-btn reveal" data-delay="220">Explore Brand Portfolio <span>→</span></a>
+  </div>
+</section>
+
+<section class="about-v2-cta">
+  <div class="about-v2-container cta-row">
+    <div class="reveal"><span class="about-eyebrow about-eyebrow-dark">Work with Total Reliance</span><h2>Let's build the right<br><em>range for your market.</em></h2><p>Talk to our wholesale team about brands, pricing, availability, and regional distribution.</p></div>
+    <a href="<?php echo site_url('/contact-us'); ?>" class="about-v2-btn about-v2-btn-primary reveal" data-delay="160">Request Wholesale Access <span>→</span></a>
+  </div>
+</section>
 
 </main>
 

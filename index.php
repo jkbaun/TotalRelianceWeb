@@ -7,7 +7,8 @@
          <div class="hero-grid-container">
              <div class="hero-content-wrapper">
                  <span class="hero-badge reveal" data-delay="0"><span class="pulse-indicator"></span> Premium B2B Wholesale Distribution</span>
-                 <h1 class="hero-header reveal" data-delay="100">Total Reliance – Your Trusted Partner for Exclusive <em>Asian Skincare</em></h1>
+                 <h1 class="hero-header reveal" data-delay="100">Total Reliance</h1>
+                 <h2 class="hero-header-subtext">Your Trusted Partner for Exclusive <em>Asian Skincare</em><h2>
                  <div class="hero-content">
                      <p class="reveal" data-delay="200">As a Bahrain-based wholesale distributor, we bridge the gap between world‑leading Asian beauty brands and retailers across the Middle East and GCC. Our direct partnerships ensure authentic products, preferred pricing, and reliable supply chains.</p>
                      <p class="reveal" data-delay="300">We specialize in luxury skincare and cosmetics from <strong>South Korea, Japan, the Philippines, Thailand, and Malaysia</strong>, delivering everything from cult‑favorite ingredients to complete skincare ranges.</p>
@@ -62,122 +63,223 @@
          <div class="glow-orb parallax-bg" data-parallax-speed="0.3"></div>
          <div class="spotlight-layer"></div>
      </section>
-
-    <!-- ========== EXCLUSIVE PARTNERS (Visual/Informational) ========== -->
-    <section class="landing-brands">
+    <!-- ========== BRAND PORTFOLIO ========== -->
+    <section class="landing-brands" id="brand-portfolio">
         <div class="brands-container">
-<div class="brands-header">
-                 <h2 class="section-title reveal" data-delay="0">Our Exclusive Distribution Partners</h2>
-                 <p class="section-desc reveal" data-delay="100">We hold direct distribution rights for these brands across Bahrain and the GCC, ensuring authenticity, preferred wholesale pricing, and reliable supply.</p>
-             </div>
 
-            <div class="carousel-wrapper">
-                <div class="brand-carousel">
+            <div class="brands-header">
+                <div class="brands-heading-copy">
+                    <span class="section-eyebrow reveal" data-delay="0">Exclusive Distribution · Bahrain &amp; GCC</span>
+                    <h2 class="section-title reveal" data-delay="70">Our Brand Portfolio</h2>
+                    <p class="section-desc reveal" data-delay="140">
+                        Selected Asian beauty brands represented through direct wholesale distribution,
+                        reliable supply, and regional market expertise.
+                    </p>
+                </div>
 
-                    <!-- Luxe Organix -->
-                    <div class="brand-card reveal" id="brand-luxe-organix">
-                        <div class="brand-logo">
-                            <h3>Luxe Organix</h3>
-                        </div>
-                        <div class="brand-info">
-                            <h4>Premium Philippine Skincare</h4>
-                            <p>High-quality, cruelty-free skin and hair care solutions designed for the modern Asian market.</p>
-                        </div>
-                    </div>
+                <div class="brand-rail-controls reveal" data-delay="210" aria-label="Brand portfolio controls">
+                    <button class="brand-rail-button" type="button" data-brand-scroll="prev" aria-label="Previous brands">←</button>
+                    <span class="brand-rail-count"><strong>05</strong> brands</span>
+                    <button class="brand-rail-button" type="button" data-brand-scroll="next" aria-label="Next brands">→</button>
+                </div>
+            </div>
 
-                    <!-- SKIN1004 -->
-                    <div class="brand-card reveal" id="brand-skin1004">
-                        <div class="brand-logo">
-                            <h3>SKIN1004</h3>
-                        </div>
-                        <div class="brand-info">
-                            <h4>Madagascar Centella Specialists</h4>
-                            <p>Award‑winning, hypoallergenic Korean skincare utilizing high‑quality Centella Asiatica from untouched nature.</p>
-                        </div>
-                    </div>
+            <div class="brand-rail-mask">
+                <div class="brand-carousel" id="brand-carousel" tabindex="0" aria-label="Brand portfolio">
 
-                    <!-- Beauty of Joseon -->
-                    <div class="brand-card reveal" id="brand-beautyofjoseon">
-                        <div class="brand-logo">
-                            <h3>Beauty of Joseon</h3>
+                    <article class="brand-card reveal" data-delay="0" id="brand-luxe-organix">
+                        <div class="brand-card-top">
+                            <span class="brand-number">01</span>
+                            <span class="brand-region">Philippines</span>
                         </div>
-                        <div class="brand-info">
-                            <h4>Traditional Hanbang Skincare</h4>
-                            <p>Reinterpreting traditional Korean skincare methods with modern formulations for deep hydration and radiance.</p>
+                        <div class="brand-mark">
+                            <span class="brand-mark-main">Luxe</span>
+                            <span class="brand-mark-accent">Organix</span>
                         </div>
-                    </div>
+                        <div class="brand-card-bottom">
+                            <span class="brand-category">Skin &amp; Hair Care</span>
+                            <p>Premium Philippine skincare with modern, accessible formulations.</p>
+                            <span class="brand-arrow" aria-hidden="true">↗</span>
+                        </div>
+                    </article>
 
-                    <!-- ANUA -->
-                    <div class="brand-card reveal" id="brand-anua">
-                        <div class="brand-logo">
-                            <h3>ANUA</h3>
+                    <article class="brand-card reveal" data-delay="70" id="brand-skin1004">
+                        <div class="brand-card-top">
+                            <span class="brand-number">02</span>
+                            <span class="brand-region">Korea</span>
                         </div>
-                        <div class="brand-info">
-                            <h4>Heartleaf Soothing Care</h4>
-                            <p>A leading Korean brand focused on pure, organic ingredients to calm irritated skin and restore balance.</p>
+                        <div class="brand-mark">
+                            <span class="brand-mark-main">SKIN</span>
+                            <span class="brand-mark-accent">1004</span>
                         </div>
-                    </div>
+                        <div class="brand-card-bottom">
+                            <span class="brand-category">Madagascar Centella</span>
+                            <p>Botanical Korean skincare built around high-quality Centella Asiatica.</p>
+                            <span class="brand-arrow" aria-hidden="true">↗</span>
+                        </div>
+                    </article>
 
-                    <!-- COSRX -->
-                    <div class="brand-card reveal" id="brand-cosrx">
-                        <div class="brand-logo">
-                            <h3>COSRX</h3>
+                    <article class="brand-card reveal" data-delay="140" id="brand-beautyofjoseon">
+                        <div class="brand-card-top">
+                            <span class="brand-number">03</span>
+                            <span class="brand-region">Korea</span>
                         </div>
-                        <div class="brand-info">
-                            <h4>Dermatological Solutions</h4>
-                            <p>Science‑backed, highly effective skincare formulas targeting specific skin concerns with minimal ingredients.</p>
+                        <div class="brand-mark">
+                            <span class="brand-mark-main">Beauty</span>
+                            <span class="brand-mark-accent">of Joseon</span>
                         </div>
-                    </div>
+                        <div class="brand-card-bottom">
+                            <span class="brand-category">Traditional Hanbang</span>
+                            <p>Traditional Korean skincare reinterpreted through modern formulations.</p>
+                            <span class="brand-arrow" aria-hidden="true">↗</span>
+                        </div>
+                    </article>
+
+                    <article class="brand-card reveal" data-delay="210" id="brand-anua">
+                        <div class="brand-card-top">
+                            <span class="brand-number">04</span>
+                            <span class="brand-region">Korea</span>
+                        </div>
+                        <div class="brand-mark">
+                            <span class="brand-mark-main">ANUA</span>
+                        </div>
+                        <div class="brand-card-bottom">
+                            <span class="brand-category">Heartleaf Skincare</span>
+                            <p>Gentle, ingredient-led care focused on calming and restoring balance.</p>
+                            <span class="brand-arrow" aria-hidden="true">↗</span>
+                        </div>
+                    </article>
+
+                    <article class="brand-card reveal" data-delay="280" id="brand-cosrx">
+                        <div class="brand-card-top">
+                            <span class="brand-number">05</span>
+                            <span class="brand-region">Korea</span>
+                        </div>
+                        <div class="brand-mark">
+                            <span class="brand-mark-main">COS</span>
+                            <span class="brand-mark-accent">RX</span>
+                        </div>
+                        <div class="brand-card-bottom">
+                            <span class="brand-category">Clinical Skincare</span>
+                            <p>Targeted, science-backed formulas with a focused ingredient philosophy.</p>
+                            <span class="brand-arrow" aria-hidden="true">↗</span>
+                        </div>
+                    </article>
 
                 </div>
             </div>
+
+            <div class="brand-rail-footer reveal" data-delay="340">
+                <span>Direct distribution rights</span>
+                <span class="rail-footer-dot"></span>
+                <span>Preferred wholesale pricing</span>
+                <span class="rail-footer-dot"></span>
+                <span>Reliable regional supply</span>
+            </div>
+
         </div>
     </section>
 
-    <!-- ========== WHY CHOOSE US ========== -->
-    <section class="landing-why-us">
+    <!-- ========== WHY TOTAL RELIANCE ========== -->
+    <section class="landing-why-us" id="why-total-reliance">
         <div class="why-us-container">
-            <div class="why-us-grid">
-                <div class="why-card reveal" data-delay="0">
-                    <div class="why-icon">🏆</div>
-                    <h3>Exclusive Distribution Rights</h3>
-                    <p>Direct ties to luxury Asian brands mean authentic products and preferred wholesale pricing unavailable to general retailers.</p>
+
+            <div class="why-us-header reveal" data-delay="0">
+                <div>
+                    <span class="section-eyebrow section-eyebrow-dark">The Total Reliance Difference</span>
+                    <h2 class="section-title section-title-dark">Built for retailers,<br><em>not just shelves.</em></h2>
                 </div>
-                <div class="why-card reveal" data-delay="100">
-                    <div class="why-icon">📦</div>
-                    <h3>Reliable Supply Chain</h3>
-                    <p>Streamlined logistics and inventory management ensure your shelves stay stocked with minimal lead time.</p>
-                </div>
-                <div class="why-card reveal" data-delay="200">
-                    <div class="why-icon">🌍</div>
-                    <h3>Regional Expertise</h3>
-                    <p>Based in Bahrain, we understand the Middle Eastern and GCC market demands, regulations, and consumer preferences.</p>
-                </div>
+                <p class="why-us-intro">
+                    From brand access to replenishment, we provide the commercial foundation
+                    retailers need to build and maintain a dependable beauty range.
+                </p>
             </div>
+
+            <div class="why-us-grid">
+                <article class="why-card reveal" data-delay="80">
+                    <div class="why-card-top">
+                        <span class="why-number">01</span>
+                        <span class="why-line"></span>
+                    </div>
+                    <h3>Exclusive Distribution Rights</h3>
+                    <p>Direct ties to Asian beauty brands provide authentic products and preferred wholesale pricing unavailable to general retailers.</p>
+                    <span class="why-tag">Brand Access</span>
+                </article>
+
+                <article class="why-card reveal" data-delay="160">
+                    <div class="why-card-top">
+                        <span class="why-number">02</span>
+                        <span class="why-line"></span>
+                    </div>
+                    <h3>Reliable Supply Chain</h3>
+                    <p>Streamlined logistics and inventory management help keep your shelves stocked with minimal lead time.</p>
+                    <span class="why-tag">Supply &amp; Logistics</span>
+                </article>
+
+                <article class="why-card reveal" data-delay="240">
+                    <div class="why-card-top">
+                        <span class="why-number">03</span>
+                        <span class="why-line"></span>
+                    </div>
+                    <h3>Regional Expertise</h3>
+                    <p>Based in Bahrain, we understand GCC market demands, regulations, and consumer preferences.</p>
+                    <span class="why-tag">GCC Knowledge</span>
+                </article>
+            </div>
+
         </div>
     </section>
 
-<!-- ========== PRODUCT CATEGORIES ========== -->
-    <section class="landing-categories">
+    <!-- ========== WHAT WE DISTRIBUTE ========== -->
+    <section class="landing-categories" id="product-categories">
         <div class="categories-wrapper">
-            <h2 class="section-title">Our Product Categories</h2>
-            <div class="categories-grid">
-                <div class="category-card reveal" data-delay="0">
-                    <div class="category-icon">💧</div>
-                    <h3>Korean Skincare</h3>
-                    <p>10‑step routines, essences, serums, and moisturizers from the world&#x27;s most innovative brands.</p>
+
+            <div class="categories-header reveal" data-delay="0">
+                <div>
+                    <span class="section-eyebrow">Product Range</span>
+                    <h2 class="section-title">What We Distribute</h2>
                 </div>
-                <div class="category-card reveal" data-delay="100">
-                    <div class="category-icon">🌸</div>
-                    <h3>Japanese Beauty</h3>
-                    <p>Traditional and modern formulations focusing on gentle, effective ingredients and timeless routines.</p>
-                </div>
-                <div class="category-card reveal" data-delay="200">
-                    <div class="category-icon">🌿</div>
-                    <h3>Philippine &amp; Thai Brands</h3>
-                    <p>Natural, herbal, and tropical‑inspired skincare leveraging local botanicals and centuries‑old remedies.</p>
-                </div>
+                <p>
+                    A focused portfolio spanning established Asian beauty markets and
+                    the categories retailers need to build complete ranges.
+                </p>
             </div>
+
+            <div class="categories-grid">
+                <article class="category-card reveal" data-delay="80">
+                    <span class="category-index">01</span>
+                    <div class="category-initial">K</div>
+                    <div>
+                        <span class="category-region">South Korea</span>
+                        <h3>Korean Skincare</h3>
+                        <p>Essences, serums, treatments, moisturizers, and complete skincare routines.</p>
+                    </div>
+                    <span class="category-arrow" aria-hidden="true">↗</span>
+                </article>
+
+                <article class="category-card reveal" data-delay="160">
+                    <span class="category-index">02</span>
+                    <div class="category-initial">J</div>
+                    <div>
+                        <span class="category-region">Japan</span>
+                        <h3>Japanese Beauty</h3>
+                        <p>Traditional and modern formulations built around gentle, effective routines.</p>
+                    </div>
+                    <span class="category-arrow" aria-hidden="true">↗</span>
+                </article>
+
+                <article class="category-card reveal" data-delay="240">
+                    <span class="category-index">03</span>
+                    <div class="category-initial">P</div>
+                    <div>
+                        <span class="category-region">Philippines &amp; Thailand</span>
+                        <h3>Regional Beauty Brands</h3>
+                        <p>Natural, herbal, and tropical-inspired skincare with distinctive local identities.</p>
+                    </div>
+                    <span class="category-arrow" aria-hidden="true">↗</span>
+                </article>
+            </div>
+
         </div>
     </section>
 
@@ -185,13 +287,53 @@
     <section class="landing-cta">
         <div class="cta-wrapper">
             <div class="cta-content reveal" data-delay="0">
-                <span class="cta-badge">Ready to Start?</span>
-                <h2>Become a Wholesale Partner</h2>
-                <p>Join retailers across the GCC who trust Total Reliance for their skincare inventory. Get access to exclusive pricing, new product launches, and dedicated support.</p>
+                <span class="cta-badge">B2B Wholesale Distribution</span>
+                <h2>Ready to build your range?</h2>
+                <p>Work with Total Reliance for exclusive access, preferred wholesale pricing, reliable supply, and dedicated regional support.</p>
             </div>
-            <a href="<?php echo site_url('/contact-us'); ?>" class="btn-primary cta-button reveal" data-delay="200">Request Access →</a>
+            <a href="<?php echo site_url('/contact-us'); ?>" class="btn-primary cta-button reveal" data-delay="180">Request Wholesale Access <span class="btn-arrow">→</span></a>
         </div>
     </section>
+
+
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const rail = document.getElementById('brand-carousel');
+    if (!rail) return;
+
+    const buttons = document.querySelectorAll('[data-brand-scroll]');
+    const getStep = () => {
+        const card = rail.querySelector('.brand-card');
+        if (!card) return rail.clientWidth * 0.85;
+        const styles = window.getComputedStyle(rail);
+        const gap = parseFloat(styles.columnGap || styles.gap || 16);
+        return card.getBoundingClientRect().width + gap;
+    };
+
+    buttons.forEach(button => {
+        button.addEventListener('click', function () {
+            const direction = this.dataset.brandScroll === 'next' ? 1 : -1;
+            rail.scrollBy({
+                left: getStep() * direction,
+                behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+            });
+        });
+    });
+
+    rail.addEventListener('keydown', function (event) {
+        if (event.key === 'ArrowRight') {
+            event.preventDefault();
+            rail.scrollBy({ left: getStep(), behavior: 'smooth' });
+        }
+        if (event.key === 'ArrowLeft') {
+            event.preventDefault();
+            rail.scrollBy({ left: -getStep(), behavior: 'smooth' });
+        }
+    });
+});
+</script>
 
 </main>
 
