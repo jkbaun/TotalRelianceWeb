@@ -596,6 +596,10 @@
   letter-spacing: -0.055em;
 }
 
+.brand-mark-main{
+  color: #fffae5
+}
+
 .brand-mark-accent {
   color: var(--brand-accent);
 }
